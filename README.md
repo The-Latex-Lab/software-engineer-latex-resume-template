@@ -27,8 +27,8 @@ A one-page, single-column resume for software engineers. Each job gets one headi
 **Your name and contact details.** Replace the long `\tllheader` line with this. The second part is your job title, and you can leave it empty.
 
 ```latex
-\newcommand{\contact}{(555) 010-0000 \textperiodcentered\ you@example.com \\ linkedin.com/in/you \textperiodcentered\ github.com/you}
-\tllheader{Your Name}{Software Engineer}{\contact}{\contact}{\contact}
+\newcommand{\contact}{(555) 010-0000 \textperiodcentered\ john.doe@example.com \\ linkedin.com/in/john\_doe \textperiodcentered\ github.com/john\_doe}
+\tllheader{John Doe}{Software Engineer}{\contact}{\contact}{\contact}
 ```
 
 **Add a job.** Copy this into the Experience section, between `\begin{tllblock}` and `\end{tllblock}`:
@@ -69,7 +69,7 @@ A one-page, single-column resume for software engineers. Each job gets one headi
 - One file and common packages only (`geometry`, `titlesec`, `enumitem`, `hyperref`, `lmodern`), so there is no class file to install.
 - Compile it with pdfLaTeX.
 - If your resume is longer than a page, it continues on the next one.
-- The people in the examples are made up.
+- John Doe and the details in the examples are placeholders.
 
 ## More templates
 
